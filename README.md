@@ -119,7 +119,7 @@ Running the full application requires an appropriately configured Firebase proje
 
 2. Open the project in Android Studio. Install Android SDK 34 and use a JDK compatible with Android Gradle Plugin 8.1.3 (JDK 17).
 3. Configure a Firebase Android app with the corresponding application ID and signing certificate, and supply the project's `app/google-services.json` configuration.
-4. Configure the backend base URL in `serverdata/ServiceCreator.kt` and update the authentication integration to use a secure server-side OAuth flow. Never embed confidential OAuth credentials in an Android application.
+4. Configure the backend base URL in `serverdata/ServiceCreator.kt` and update the authentication integration to use a secure server-side OAuth flow. 
 5. Sync Gradle and build a debug APK:
 
    ```bash
