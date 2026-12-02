@@ -108,7 +108,7 @@ app/src/main/
 
 ## Getting Started
 
-This repository contains a 2024 student project prototype. Running the full application requires an appropriately configured Firebase project, Google Sign-In integration, and a compatible backend API. Historical external services may no longer be available.
+Running the full application requires an appropriately configured Firebase project, Google Sign-In integration, and a compatible backend API. 
 
 1. Clone the repository:
 
@@ -127,8 +127,6 @@ This repository contains a 2024 student project prototype. Running the full appl
    ```
 
 6. Run the application on an Android emulator or device (API level 28 or higher).
-
-These steps describe the intended setup; current build and backend availability have not been verified.
 
 ## Android Team
 
